@@ -1,0 +1,61 @@
+{
+  "experiment_name": "rev_rectangle_r4_da_context",
+  "cipher": "rectangle64_80",
+  "rounds": 4,
+  "difference_set_name": "DA-k4",
+  "k": 4,
+  "row_differences": [
+    "0x0000000000000001",
+    "0x0000000000000002",
+    "0x0000000000000010",
+    "0x0000000100000001"
+  ],
+  "positive_fraction": 0.5,
+  "data": {
+    "train": {
+      "examples": 65536,
+      "seed": 20260701
+    },
+    "validation": {
+      "examples": 16384,
+      "seed": 20260702
+    },
+    "test": {
+      "examples": 16384,
+      "seed": 20260703
+    }
+  },
+  "progress_every": 4096,
+  "output_dir": "data/generated/rev_rectangle_r4_da_k4_data",
+  "model": {
+    "type": "flattened_mlp",
+    "hidden_dims": [
+      256,
+      128
+    ],
+    "dropout": 0.0,
+    "row_context_mode": "input_difference_bits"
+  },
+  "training": {
+    "batch_size": 512,
+    "evaluation_batch_size": 2048,
+    "epochs": 30,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "early_stopping_patience": 7,
+    "early_stopping_enabled": false,
+    "min_delta": 0.0001,
+    "selection_metric": "auc",
+    "num_workers": 0,
+    "deterministic": true,
+    "torch_num_threads": 4,
+    "torch_num_interop_threads": 1,
+    "input_order_mode": "canonical"
+  },
+  "model_seeds": [
+    9001,
+    9002,
+    9003
+  ],
+  "output_root": "outputs/runs"
+}

@@ -1,0 +1,162 @@
+{
+  "k": 4,
+  "num_permutations": 24,
+  "canonical_auc": 0.6967118643224239,
+  "worst_auc": 0.6967118643224239,
+  "best_auc": 0.7028937432914972,
+  "mean_auc": 0.6999670108780265,
+  "auc_range": 0.006181878969073296,
+  "canonical_minus_worst_auc": 0.0,
+  "permutation_averaged_auc": 0.7172984704375267,
+  "max_flip_rate_vs_canonical": 0.209197998046875,
+  "mean_flip_rate_vs_canonical": 0.18512471516927084,
+  "mean_per_sample_probability_range": 0.31836307305934497,
+  "p95_per_sample_probability_range": 0.4712932676076889,
+  "max_per_sample_probability_range": 0.7625862807035446,
+  "permutations": [
+    {
+      "order": "0-1-2-3",
+      "auc": 0.6967118643224239,
+      "accuracy": 0.63226318359375,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "0-1-3-2",
+      "auc": 0.6983323004096746,
+      "accuracy": 0.636505126953125,
+      "flip_rate_vs_canonical": 0.172271728515625
+    },
+    {
+      "order": "0-2-1-3",
+      "auc": 0.7005573399364948,
+      "accuracy": 0.636688232421875,
+      "flip_rate_vs_canonical": 0.180023193359375
+    },
+    {
+      "order": "0-2-3-1",
+      "auc": 0.7015074733644724,
+      "accuracy": 0.638580322265625,
+      "flip_rate_vs_canonical": 0.194732666015625
+    },
+    {
+      "order": "0-3-1-2",
+      "auc": 0.7000956200063229,
+      "accuracy": 0.6361083984375,
+      "flip_rate_vs_canonical": 0.1937255859375
+    },
+    {
+      "order": "0-3-2-1",
+      "auc": 0.6978423744440079,
+      "accuracy": 0.634674072265625,
+      "flip_rate_vs_canonical": 0.175445556640625
+    },
+    {
+      "order": "1-0-2-3",
+      "auc": 0.700748173519969,
+      "accuracy": 0.63592529296875,
+      "flip_rate_vs_canonical": 0.1693115234375
+    },
+    {
+      "order": "1-0-3-2",
+      "auc": 0.6982386186718941,
+      "accuracy": 0.634613037109375,
+      "flip_rate_vs_canonical": 0.203155517578125
+    },
+    {
+      "order": "1-2-0-3",
+      "auc": 0.7023364026099443,
+      "accuracy": 0.63702392578125,
+      "flip_rate_vs_canonical": 0.19354248046875
+    },
+    {
+      "order": "1-2-3-0",
+      "auc": 0.6981381680816412,
+      "accuracy": 0.632415771484375,
+      "flip_rate_vs_canonical": 0.201141357421875
+    },
+    {
+      "order": "1-3-0-2",
+      "auc": 0.6994134299457073,
+      "accuracy": 0.634674072265625,
+      "flip_rate_vs_canonical": 0.209197998046875
+    },
+    {
+      "order": "1-3-2-0",
+      "auc": 0.6985555961728096,
+      "accuracy": 0.63519287109375,
+      "flip_rate_vs_canonical": 0.19598388671875
+    },
+    {
+      "order": "2-0-1-3",
+      "auc": 0.7012668624520302,
+      "accuracy": 0.63720703125,
+      "flip_rate_vs_canonical": 0.196044921875
+    },
+    {
+      "order": "2-0-3-1",
+      "auc": 0.7028937432914972,
+      "accuracy": 0.639373779296875,
+      "flip_rate_vs_canonical": 0.209075927734375
+    },
+    {
+      "order": "2-1-0-3",
+      "auc": 0.6998128034174442,
+      "accuracy": 0.63470458984375,
+      "flip_rate_vs_canonical": 0.179443359375
+    },
+    {
+      "order": "2-1-3-0",
+      "auc": 0.6968324147164822,
+      "accuracy": 0.634185791015625,
+      "flip_rate_vs_canonical": 0.197540283203125
+    },
+    {
+      "order": "2-3-0-1",
+      "auc": 0.7017878815531731,
+      "accuracy": 0.637939453125,
+      "flip_rate_vs_canonical": 0.19940185546875
+    },
+    {
+      "order": "2-3-1-0",
+      "auc": 0.7024934515357018,
+      "accuracy": 0.638153076171875,
+      "flip_rate_vs_canonical": 0.202728271484375
+    },
+    {
+      "order": "3-0-1-2",
+      "auc": 0.6997967008501291,
+      "accuracy": 0.63775634765625,
+      "flip_rate_vs_canonical": 0.20037841796875
+    },
+    {
+      "order": "3-0-2-1",
+      "auc": 0.702073534950614,
+      "accuracy": 0.638763427734375,
+      "flip_rate_vs_canonical": 0.195526123046875
+    },
+    {
+      "order": "3-1-0-2",
+      "auc": 0.6989917363971472,
+      "accuracy": 0.634002685546875,
+      "flip_rate_vs_canonical": 0.198577880859375
+    },
+    {
+      "order": "3-1-2-0",
+      "auc": 0.6997893396764994,
+      "accuracy": 0.636383056640625,
+      "flip_rate_vs_canonical": 0.173248291015625
+    },
+    {
+      "order": "3-2-0-1",
+      "auc": 0.7017620839178562,
+      "accuracy": 0.640045166015625,
+      "flip_rate_vs_canonical": 0.200225830078125
+    },
+    {
+      "order": "3-2-1-0",
+      "auc": 0.6992303468286991,
+      "accuracy": 0.63580322265625,
+      "flip_rate_vs_canonical": 0.2022705078125
+    }
+  ]
+}

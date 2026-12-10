@@ -1,0 +1,108 @@
+{
+  "best_epoch": 16,
+  "best_optimizer_step": 2048,
+  "canonical_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "canonical_test_metrics": {
+    "accuracy": 0.8470458984375,
+    "advantage": 0.694091796875,
+    "auc": 0.9179373756051064,
+    "fn": 1923,
+    "fp": 583,
+    "loss": 0.35601890087127686,
+    "positive_prediction_rate": 0.418212890625,
+    "precision": 0.9149153531815528,
+    "recall": 0.7652587890625,
+    "specificity": 0.9288330078125,
+    "tn": 7609,
+    "tp": 6269
+  },
+  "checkpoint": "outputs/runs/rev_present_r5_db_invariant_no_context_matched/invariant_mlp_seed9002/best_checkpoint.pt",
+  "cipher": "present64_80",
+  "cipher_family": "",
+  "data_dir": "data/generated/present_r5_db_k4_pilot",
+  "device": "cpu",
+  "difference_set_name": "DB-k4",
+  "epochs_completed": 60,
+  "experiment_name": "rev_present_r5_db_invariant_no_context_matched",
+  "format_version": 2,
+  "input_order_mode": "canonical",
+  "k": 4,
+  "model_kwargs": {
+    "block_bits": 64,
+    "classifier_hidden_dims": [
+      128
+    ],
+    "dropout": 0.0,
+    "k": 4,
+    "pooling": "mean",
+    "row_embedding_dim": 64,
+    "row_hidden_dims": [
+      128
+    ]
+  },
+  "model_type": "invariant_mlp",
+  "optimizer_steps_completed": 7680,
+  "reference_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "reference_test_metrics": {
+    "accuracy": 0.8470458984375,
+    "advantage": 0.694091796875,
+    "auc": 0.9179373756051064,
+    "fn": 1923,
+    "fp": 583,
+    "loss": 0.35601890087127686,
+    "positive_prediction_rate": 0.418212890625,
+    "precision": 0.9149153531815528,
+    "recall": 0.7652587890625,
+    "specificity": 0.9288330078125,
+    "tn": 7609,
+    "tp": 6269
+  },
+  "rounds": 5,
+  "row_context_mode": "none",
+  "run_name": "invariant_mlp_seed9002",
+  "seed": 9002,
+  "steps_per_epoch": 128,
+  "total_training_seconds": 65.46546319399931,
+  "trainable_parameters": 25025,
+  "training_spec": {
+    "batch_size": 512,
+    "deterministic": true,
+    "early_stopping_enabled": false,
+    "early_stopping_patience": 7,
+    "epochs": 60,
+    "evaluation_batch_size": 2048,
+    "fixed_order": null,
+    "input_order_mode": "canonical",
+    "learning_rate": 0.001,
+    "min_delta": 0.0001,
+    "num_workers": 0,
+    "selection_metric": "auc",
+    "torch_num_interop_threads": 1,
+    "torch_num_threads": 4,
+    "weight_decay": 0.0
+  },
+  "validation_metrics": {
+    "accuracy": 0.84124755859375,
+    "advantage": 0.6824951171875,
+    "auc": 0.9140359163284302,
+    "fn": 1972,
+    "fp": 629,
+    "loss": 0.3648063391447067,
+    "positive_prediction_rate": 0.41802978515625,
+    "precision": 0.9081617754416703,
+    "recall": 0.75927734375,
+    "specificity": 0.9232177734375,
+    "tn": 7563,
+    "tp": 6220
+  }
+}

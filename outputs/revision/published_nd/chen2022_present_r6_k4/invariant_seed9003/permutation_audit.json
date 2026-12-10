@@ -1,0 +1,162 @@
+{
+  "k": 4,
+  "num_permutations": 24,
+  "canonical_auc": 0.5,
+  "worst_auc": 0.5,
+  "best_auc": 0.5,
+  "mean_auc": 0.5,
+  "auc_range": 0.0,
+  "canonical_minus_worst_auc": 0.0,
+  "permutation_averaged_auc": 0.5,
+  "max_flip_rate_vs_canonical": 0.0,
+  "mean_flip_rate_vs_canonical": 0.0,
+  "mean_per_sample_probability_range": 0.0,
+  "p95_per_sample_probability_range": 0.0,
+  "max_per_sample_probability_range": 0.0,
+  "permutations": [
+    {
+      "order": "0-1-2-3",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "0-1-3-2",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "0-2-1-3",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "0-2-3-1",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "0-3-1-2",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "0-3-2-1",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "1-0-2-3",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "1-0-3-2",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "1-2-0-3",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "1-2-3-0",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "1-3-0-2",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "1-3-2-0",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "2-0-1-3",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "2-0-3-1",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "2-1-0-3",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "2-1-3-0",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "2-3-0-1",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "2-3-1-0",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "3-0-1-2",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "3-0-2-1",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "3-1-0-2",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "3-1-2-0",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "3-2-0-1",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    },
+    {
+      "order": "3-2-1-0",
+      "auc": 0.5,
+      "accuracy": 0.5,
+      "flip_rate_vs_canonical": 0.0
+    }
+  ]
+}

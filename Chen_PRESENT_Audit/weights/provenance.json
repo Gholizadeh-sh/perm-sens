@@ -1,0 +1,20 @@
+{
+  "9001": {
+    "source": "outputs/revision/published_nd/chen2022_present_r6_k4/matched_standard/invariant_matched_seed9001/checkpoint.pt",
+    "source_sha256": "1b4f0ebc0cafa8bdcd3bc0062b36f165fc4a7bc4bbbf3e9caf9bfd50e4eeda6d",
+    "npz_sha256": "054940e2645b805d63cc2c56aceeb12caddf33671e56e6a278d2d17e7267d9c4",
+    "canonical_auc_on_original_32768": 0.615660673007369
+  },
+  "9002": {
+    "source": "outputs/revision/published_nd/chen2022_present_r6_k4/matched_standard/invariant_matched_seed9002/checkpoint.pt",
+    "source_sha256": "567522f476373c02c56518ae45431127e0b2f229413f6be163653ca89081e0e5",
+    "npz_sha256": "33a304add17531e301ec23bebb2b5749a351a3af68d4bf1d1488c0a55e5f5858",
+    "canonical_auc_on_original_32768": 0.6108286026865244
+  },
+  "9003": {
+    "source": "outputs/revision/published_nd/chen2022_present_r6_k4/matched_standard/invariant_matched_seed9003/checkpoint.pt",
+    "source_sha256": "402dbf69f31765b94d733a1b0e5e3da36108e76ba6e55c3d3467988b34c75ba4",
+    "npz_sha256": "81f06c8caafb284817dd84ea8b4fcbbd1060cbd6babe335109d5eac5f6fc96d8",
+    "canonical_auc_on_original_32768": 0.6127500496804714
+  }
+}

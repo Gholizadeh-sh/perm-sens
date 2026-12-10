@@ -1,0 +1,2 @@
+experiment_name,training_order,canonical_auc_mean,canonical_auc_std,reference_auc_mean,reference_auc_std,mean_auc_mean,mean_auc_std,auc_range_mean,auc_range_std
+present_r5_da_k4_fixed_2301,2-3-0-1,0.7984641765554746,0.0018609527314616694,0.8582432642579079,0.0016460186648760524,0.8215308572269149,0.0012164027886468537,0.059779087702433266,0.0017682091676298076

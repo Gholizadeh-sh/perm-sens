@@ -1,0 +1,28 @@
+{
+  "history": [
+    {
+      "best_epoch_so_far": 1,
+      "epoch": 1,
+      "epoch_seconds": 0.025518621998344315,
+      "improved": 1,
+      "selection_score": 0.64404296875,
+      "train_accuracy": 0.51171875,
+      "train_loss": 0.6931042671203613,
+      "validation_accuracy": 0.546875,
+      "validation_auc": 0.64404296875,
+      "validation_loss": 0.6890407204627991
+    },
+    {
+      "best_epoch_so_far": 2,
+      "epoch": 2,
+      "epoch_seconds": 0.014229499000066426,
+      "improved": 1,
+      "selection_score": 0.6904296875,
+      "train_accuracy": 0.609375,
+      "train_loss": 0.6771318018436432,
+      "validation_accuracy": 0.4921875,
+      "validation_auc": 0.6904296875,
+      "validation_loss": 0.6859652996063232
+    }
+  ]
+}

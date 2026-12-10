@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "scripts/run_revision_suite.py", line 16, in <module>
+    from present_perm.evaluation import aggregate_results, evaluate_all_global_permutations
+  File "src/present_perm/evaluation/__init__.py", line 4, in <module>
+    from .permutation_eval import evaluate_all_global_permutations
+  File "src/present_perm/evaluation/permutation_eval.py", line 23, in <module>
+    from present_perm.training.metrics import metrics_from_probabilities, predict_loader
+  File "src/present_perm/training/__init__.py", line 3, in <module>
+    from .metrics import metrics_from_probabilities, predict_loader
+  File "src/present_perm/training/metrics.py", line 10, in <module>
+    from sklearn.metrics import roc_auc_score
+ModuleNotFoundError: No module named 'sklearn'

@@ -1,0 +1,15 @@
+{
+  "purpose": "matched architecture comparison on identical Chen-setting data",
+  "loss": "BCEWithLogitsLoss",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "epochs": 30,
+  "batch_size": 512,
+  "seeds": [
+    9001,
+    9002,
+    9003
+  ],
+  "source_data": "/home/me/Thesis/perm-diff-present/present-permutation-study-major-revision-phase1.1/outputs/revision/published_nd/chen2022_present_r6_k4/data"
+}

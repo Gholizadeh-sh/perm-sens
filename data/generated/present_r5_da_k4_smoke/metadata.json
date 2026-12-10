@@ -1,0 +1,77 @@
+{
+  "base_difference": "0x0000000000000000",
+  "bit_order": "least_significant_bit_first",
+  "block_bits": 64,
+  "canonical_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cipher": "present64_80",
+  "experiment_name": "present_r5_da_k4_smoke",
+  "format_version": 1,
+  "k": 4,
+  "key_bits": 80,
+  "key_protocol": "independent_uniform_80_bit_key_per_example; shared_within_example",
+  "negative_protocol": "k+1 independent plaintexts under one per-example key; shared base ciphertext layout",
+  "positive_fraction": 0.5,
+  "positive_protocol": "one base plaintext P and P xor delta_i for every row",
+  "representation": "shared_base_multi_difference",
+  "rounds": 5,
+  "row_differences": [
+    "0x0000000000000001",
+    "0x0000000000000002",
+    "0x0000000000000010",
+    "0x0000000100000001"
+  ],
+  "splits": {
+    "test": {
+      "dtype": "uint8",
+      "examples": 128,
+      "generation_seconds": 0.012314195000044492,
+      "negatives": 64,
+      "path": "test.npz",
+      "positives": 64,
+      "seed": 20260703,
+      "sha256": "53df26175107197528450412d5e20ac47c4ed76cf4f35c7e363b712a7ee36476",
+      "shape": [
+        128,
+        4,
+        64
+      ]
+    },
+    "train": {
+      "dtype": "uint8",
+      "examples": 256,
+      "generation_seconds": 0.02341395000007651,
+      "negatives": 128,
+      "path": "train.npz",
+      "positives": 128,
+      "seed": 20260701,
+      "sha256": "ddd7a0112c203b7c5193d9540f0ffb13c0b7c459bf66167a1e62f79340513bfd",
+      "shape": [
+        256,
+        4,
+        64
+      ]
+    },
+    "validation": {
+      "dtype": "uint8",
+      "examples": 128,
+      "generation_seconds": 0.012757443999817042,
+      "negatives": 64,
+      "path": "validation.npz",
+      "positives": 64,
+      "seed": 20260702,
+      "sha256": "ae8454de615335fd1fcc7992fb13e848b97bfce10a4d172cc510311106a97edd",
+      "shape": [
+        128,
+        4,
+        64
+      ]
+    }
+  },
+  "tensor_semantics": "X[N, row_difference_id, ciphertext_difference_bit_lsb_first]",
+  "total_generation_seconds": 0.06395115800000895
+}

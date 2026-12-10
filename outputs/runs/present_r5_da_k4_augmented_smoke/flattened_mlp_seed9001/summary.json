@@ -1,0 +1,95 @@
+{
+  "best_epoch": 2,
+  "canonical_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "canonical_test_metrics": {
+    "accuracy": 0.5234375,
+    "advantage": 0.046875,
+    "auc": 0.660400390625,
+    "fn": 61,
+    "fp": 0,
+    "loss": 0.6890283823013306,
+    "positive_prediction_rate": 0.0234375,
+    "precision": 1.0,
+    "recall": 0.046875,
+    "specificity": 1.0,
+    "tn": 64,
+    "tp": 3
+  },
+  "checkpoint": "outputs/runs/present_r5_da_k4_augmented_smoke/flattened_mlp_seed9001/best_checkpoint.pt",
+  "data_dir": "data/generated/present_r5_da_k4_smoke",
+  "device": "cpu",
+  "epochs_completed": 2,
+  "experiment_name": "present_r5_da_k4_augmented_smoke",
+  "format_version": 2,
+  "input_order_mode": "random_samplewise",
+  "model_kwargs": {
+    "block_bits": 128,
+    "dropout": 0.0,
+    "hidden_dims": [
+      256,
+      128
+    ],
+    "k": 4
+  },
+  "model_type": "flattened_mlp",
+  "reference_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "reference_test_metrics": {
+    "accuracy": 0.5234375,
+    "advantage": 0.046875,
+    "auc": 0.660400390625,
+    "fn": 61,
+    "fp": 0,
+    "loss": 0.6890283823013306,
+    "positive_prediction_rate": 0.0234375,
+    "precision": 1.0,
+    "recall": 0.046875,
+    "specificity": 1.0,
+    "tn": 64,
+    "tp": 3
+  },
+  "row_context_mode": "input_difference_bits",
+  "run_name": "flattened_mlp_seed9001",
+  "seed": 9001,
+  "total_training_seconds": 0.08202339499985101,
+  "trainable_parameters": 164353,
+  "training_spec": {
+    "batch_size": 512,
+    "deterministic": true,
+    "early_stopping_patience": 7,
+    "epochs": 2,
+    "evaluation_batch_size": 2048,
+    "fixed_order": null,
+    "input_order_mode": "random_samplewise",
+    "learning_rate": 0.001,
+    "min_delta": 0.0001,
+    "num_workers": 0,
+    "selection_metric": "auc",
+    "torch_num_interop_threads": 1,
+    "torch_num_threads": 4,
+    "weight_decay": 0.0
+  },
+  "validation_metrics": {
+    "accuracy": 0.5,
+    "advantage": 0.0,
+    "auc": 0.687744140625,
+    "fn": 64,
+    "fp": 0,
+    "loss": 0.688680112361908,
+    "positive_prediction_rate": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "tn": 64,
+    "tp": 0
+  }
+}

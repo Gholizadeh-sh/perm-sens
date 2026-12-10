@@ -1,0 +1,7 @@
+model,seed,core_run,generalization_run,core_completed_epochs,generalization_completed_epochs,core_selected_epoch,generalization_selected_epoch,canonical_auc_core,canonical_auc_generalization,prediction_archive_sha256_equal
+context,9001,rev_present_r5_da_context_matched,rev_present_r5_da_context,60,30,8,8,0.85712780803442,0.85712780803442,True
+context,9002,rev_present_r5_da_context_matched,rev_present_r5_da_context,60,30,8,8,0.8557252138853073,0.8557252138853073,True
+context,9003,rev_present_r5_da_context_matched,rev_present_r5_da_context,60,30,10,10,0.8558538854122162,0.8558538854122162,True
+invariant,9001,rev_present_r5_da_invariant_matched,rev_present_r5_da_invariant,60,30,15,15,0.9473616629838943,0.9473616629838943,True
+invariant,9002,rev_present_r5_da_invariant_matched,rev_present_r5_da_invariant,60,30,19,19,0.9475334361195564,0.9475334361195564,True
+invariant,9003,rev_present_r5_da_invariant_matched,rev_present_r5_da_invariant,60,30,22,22,0.9448435306549072,0.9448435306549072,True

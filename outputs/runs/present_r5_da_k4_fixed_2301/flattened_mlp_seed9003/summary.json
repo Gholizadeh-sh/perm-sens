@@ -1,0 +1,87 @@
+{
+  "best_epoch": 8,
+  "canonical_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "canonical_test_metrics": null,
+  "checkpoint": "outputs/runs/present_r5_da_k4_fixed_2301/flattened_mlp_seed9003/best_checkpoint.pt",
+  "data_dir": "data/generated/present_r5_da_k4_pilot",
+  "device": "cpu",
+  "epochs_completed": 15,
+  "experiment_name": "present_r5_da_k4_fixed_2301",
+  "format_version": 2,
+  "input_order_mode": "fixed",
+  "model_kwargs": {
+    "block_bits": 64,
+    "dropout": 0.0,
+    "hidden_dims": [
+      256,
+      128
+    ],
+    "k": 4
+  },
+  "model_type": "flattened_mlp",
+  "reference_order": [
+    2,
+    3,
+    0,
+    1
+  ],
+  "reference_test_metrics": {
+    "accuracy": 0.778076171875,
+    "advantage": 0.55615234375,
+    "auc": 0.8564290702342987,
+    "fn": 1993,
+    "fp": 1643,
+    "loss": 0.4957396015524864,
+    "positive_prediction_rate": 0.4786376953125,
+    "precision": 0.7904871206324917,
+    "recall": 0.7567138671875,
+    "specificity": 0.7994384765625,
+    "tn": 6549,
+    "tp": 6199
+  },
+  "row_context_mode": "none",
+  "run_name": "flattened_mlp_seed9003",
+  "seed": 9003,
+  "total_training_seconds": 15.46474274799948,
+  "trainable_parameters": 98817,
+  "training_spec": {
+    "batch_size": 512,
+    "deterministic": true,
+    "early_stopping_patience": 7,
+    "epochs": 30,
+    "evaluation_batch_size": 2048,
+    "fixed_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "input_order_mode": "fixed",
+    "learning_rate": 0.001,
+    "min_delta": 0.0001,
+    "num_workers": 0,
+    "selection_metric": "auc",
+    "torch_num_interop_threads": 1,
+    "torch_num_threads": 4,
+    "weight_decay": 0.0
+  },
+  "validation_metrics": {
+    "accuracy": 0.77813720703125,
+    "advantage": 0.5562744140625,
+    "auc": 0.8592770919203758,
+    "fn": 1952,
+    "fp": 1683,
+    "loss": 0.49030207842588425,
+    "positive_prediction_rate": 0.48358154296875,
+    "precision": 0.7875804619462324,
+    "recall": 0.76171875,
+    "specificity": 0.7945556640625,
+    "tn": 6509,
+    "tp": 6240
+  }
+}

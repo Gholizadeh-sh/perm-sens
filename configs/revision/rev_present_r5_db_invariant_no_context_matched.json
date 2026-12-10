@@ -1,0 +1,65 @@
+{
+  "experiment_name": "rev_present_r5_db_invariant_no_context_matched",
+  "cipher": "present64_80",
+  "rounds": 5,
+  "difference_set_name": "DB-k4",
+  "k": 4,
+  "row_differences": [
+    "0x000000000000000F",
+    "0x0000000000000080",
+    "0x0000000000008000",
+    "0x0000000080000000"
+  ],
+  "positive_fraction": 0.5,
+  "data": {
+    "train": {
+      "examples": 65536,
+      "seed": 20260711
+    },
+    "validation": {
+      "examples": 16384,
+      "seed": 20260712
+    },
+    "test": {
+      "examples": 16384,
+      "seed": 20260713
+    }
+  },
+  "progress_every": 4096,
+  "output_dir": "data/generated/present_r5_db_k4_pilot",
+  "model": {
+    "type": "invariant_mlp",
+    "row_hidden_dims": [
+      128
+    ],
+    "row_embedding_dim": 64,
+    "classifier_hidden_dims": [
+      128
+    ],
+    "dropout": 0.0,
+    "pooling": "mean",
+    "row_context_mode": "none"
+  },
+  "training": {
+    "batch_size": 512,
+    "evaluation_batch_size": 2048,
+    "epochs": 60,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "early_stopping_patience": 7,
+    "early_stopping_enabled": false,
+    "min_delta": 0.0001,
+    "selection_metric": "auc",
+    "num_workers": 0,
+    "deterministic": true,
+    "torch_num_threads": 4,
+    "torch_num_interop_threads": 1,
+    "input_order_mode": "canonical"
+  },
+  "model_seeds": [
+    9001,
+    9002,
+    9003
+  ],
+  "output_root": "outputs/runs"
+}

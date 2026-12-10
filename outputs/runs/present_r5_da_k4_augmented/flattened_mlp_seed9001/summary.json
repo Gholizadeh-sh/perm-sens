@@ -1,0 +1,95 @@
+{
+  "best_epoch": 30,
+  "canonical_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "canonical_test_metrics": {
+    "accuracy": 0.84613037109375,
+    "advantage": 0.6922607421875,
+    "auc": 0.9235878735780716,
+    "fn": 1196,
+    "fp": 1325,
+    "loss": 0.3557330071926117,
+    "positive_prediction_rate": 0.50787353515625,
+    "precision": 0.8407643312101911,
+    "recall": 0.85400390625,
+    "specificity": 0.8382568359375,
+    "tn": 6867,
+    "tp": 6996
+  },
+  "checkpoint": "outputs/runs/present_r5_da_k4_augmented/flattened_mlp_seed9001/best_checkpoint.pt",
+  "data_dir": "data/generated/present_r5_da_k4_pilot",
+  "device": "cpu",
+  "epochs_completed": 30,
+  "experiment_name": "present_r5_da_k4_augmented",
+  "format_version": 2,
+  "input_order_mode": "random_samplewise",
+  "model_kwargs": {
+    "block_bits": 128,
+    "dropout": 0.0,
+    "hidden_dims": [
+      256,
+      128
+    ],
+    "k": 4
+  },
+  "model_type": "flattened_mlp",
+  "reference_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "reference_test_metrics": {
+    "accuracy": 0.84613037109375,
+    "advantage": 0.6922607421875,
+    "auc": 0.9235878735780716,
+    "fn": 1196,
+    "fp": 1325,
+    "loss": 0.3557330071926117,
+    "positive_prediction_rate": 0.50787353515625,
+    "precision": 0.8407643312101911,
+    "recall": 0.85400390625,
+    "specificity": 0.8382568359375,
+    "tn": 6867,
+    "tp": 6996
+  },
+  "row_context_mode": "input_difference_bits",
+  "run_name": "flattened_mlp_seed9001",
+  "seed": 9001,
+  "total_training_seconds": 32.684730345999924,
+  "trainable_parameters": 164353,
+  "training_spec": {
+    "batch_size": 512,
+    "deterministic": true,
+    "early_stopping_patience": 7,
+    "epochs": 30,
+    "evaluation_batch_size": 2048,
+    "fixed_order": null,
+    "input_order_mode": "random_samplewise",
+    "learning_rate": 0.001,
+    "min_delta": 0.0001,
+    "num_workers": 0,
+    "selection_metric": "auc",
+    "torch_num_interop_threads": 1,
+    "torch_num_threads": 4,
+    "weight_decay": 0.0
+  },
+  "validation_metrics": {
+    "accuracy": 0.84539794921875,
+    "advantage": 0.6907958984375,
+    "auc": 0.9236684292554855,
+    "fn": 1154,
+    "fp": 1379,
+    "loss": 0.3555641397833824,
+    "positive_prediction_rate": 0.51373291015625,
+    "precision": 0.8361649043602234,
+    "recall": 0.859130859375,
+    "specificity": 0.8316650390625,
+    "tn": 6813,
+    "tp": 7038
+  }
+}

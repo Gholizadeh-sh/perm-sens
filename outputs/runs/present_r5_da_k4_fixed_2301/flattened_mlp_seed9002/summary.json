@@ -1,0 +1,87 @@
+{
+  "best_epoch": 8,
+  "canonical_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "canonical_test_metrics": null,
+  "checkpoint": "outputs/runs/present_r5_da_k4_fixed_2301/flattened_mlp_seed9002/best_checkpoint.pt",
+  "data_dir": "data/generated/present_r5_da_k4_pilot",
+  "device": "cpu",
+  "epochs_completed": 15,
+  "experiment_name": "present_r5_da_k4_fixed_2301",
+  "format_version": 2,
+  "input_order_mode": "fixed",
+  "model_kwargs": {
+    "block_bits": 64,
+    "dropout": 0.0,
+    "hidden_dims": [
+      256,
+      128
+    ],
+    "k": 4
+  },
+  "model_type": "flattened_mlp",
+  "reference_order": [
+    2,
+    3,
+    0,
+    1
+  ],
+  "reference_test_metrics": {
+    "accuracy": 0.78240966796875,
+    "advantage": 0.5648193359375,
+    "auc": 0.8596411794424057,
+    "fn": 1914,
+    "fp": 1651,
+    "loss": 0.49317649379372597,
+    "positive_prediction_rate": 0.48394775390625,
+    "precision": 0.7917770210619246,
+    "recall": 0.766357421875,
+    "specificity": 0.7984619140625,
+    "tn": 6541,
+    "tp": 6278
+  },
+  "row_context_mode": "none",
+  "run_name": "flattened_mlp_seed9002",
+  "seed": 9002,
+  "total_training_seconds": 12.84859462699933,
+  "trainable_parameters": 98817,
+  "training_spec": {
+    "batch_size": 512,
+    "deterministic": true,
+    "early_stopping_patience": 7,
+    "epochs": 30,
+    "evaluation_batch_size": 2048,
+    "fixed_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "input_order_mode": "fixed",
+    "learning_rate": 0.001,
+    "min_delta": 0.0001,
+    "num_workers": 0,
+    "selection_metric": "auc",
+    "torch_num_interop_threads": 1,
+    "torch_num_threads": 4,
+    "weight_decay": 0.0
+  },
+  "validation_metrics": {
+    "accuracy": 0.78619384765625,
+    "advantage": 0.5723876953125,
+    "auc": 0.86445302516222,
+    "fn": 1839,
+    "fp": 1664,
+    "loss": 0.4827789142727852,
+    "positive_prediction_rate": 0.48931884765625,
+    "precision": 0.7924410627416739,
+    "recall": 0.7755126953125,
+    "specificity": 0.796875,
+    "tn": 6528,
+    "tp": 6353
+  }
+}

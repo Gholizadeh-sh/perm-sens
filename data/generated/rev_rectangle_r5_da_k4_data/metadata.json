@@ -1,0 +1,79 @@
+{
+  "base_difference": "0x0000000000000000",
+  "bit_order": "least_significant_bit_first",
+  "block_bits": 64,
+  "canonical_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cipher": "rectangle64_80",
+  "cipher_display_name": "RECTANGLE-64/80",
+  "cipher_family": "SPN",
+  "experiment_name": "rev_rectangle_r5_da_context",
+  "format_version": 2,
+  "k": 4,
+  "key_bits": 80,
+  "key_protocol": "independent_uniform_80_bit_key_per_example; shared_within_example",
+  "negative_protocol": "k+1 independent plaintexts under one per-example key; shared base ciphertext layout",
+  "positive_fraction": 0.5,
+  "positive_protocol": "one base plaintext P and P xor delta_i for every row",
+  "representation": "shared_base_multi_difference",
+  "rounds": 5,
+  "row_differences": [
+    "0x0000000000000001",
+    "0x0000000000000002",
+    "0x0000000000000010",
+    "0x0000000100000001"
+  ],
+  "splits": {
+    "test": {
+      "dtype": "uint8",
+      "examples": 16384,
+      "generation_seconds": 3.426696118000109,
+      "negatives": 8192,
+      "path": "test.npz",
+      "positives": 8192,
+      "seed": 20260703,
+      "sha256": "1639419b268ba32b7c6c2d5612fa0afd6435f6ef7f46d7777e5c3b3a80e92eb8",
+      "shape": [
+        16384,
+        4,
+        64
+      ]
+    },
+    "train": {
+      "dtype": "uint8",
+      "examples": 65536,
+      "generation_seconds": 13.81623249200129,
+      "negatives": 32768,
+      "path": "train.npz",
+      "positives": 32768,
+      "seed": 20260701,
+      "sha256": "3e6c80577f702bf3f3496686a02a7b6c99e8c786991d17443d0854fcfc6b7b7d",
+      "shape": [
+        65536,
+        4,
+        64
+      ]
+    },
+    "validation": {
+      "dtype": "uint8",
+      "examples": 16384,
+      "generation_seconds": 3.3814001899991126,
+      "negatives": 8192,
+      "path": "validation.npz",
+      "positives": 8192,
+      "seed": 20260702,
+      "sha256": "3aa3cf5287a14e24a9a63b56ef7d5d0fd24be8268e2625186112cd4186f265db",
+      "shape": [
+        16384,
+        4,
+        64
+      ]
+    }
+  },
+  "tensor_semantics": "X[N, row_difference_id, ciphertext_difference_bit_lsb_first]",
+  "total_generation_seconds": 22.68558047499755
+}

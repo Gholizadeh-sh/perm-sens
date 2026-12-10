@@ -1,0 +1,71 @@
+{
+  "best_epoch": 8,
+  "canonical_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "canonical_test_metrics": {
+    "accuracy": 0.77679443359375,
+    "advantage": 0.5535888671875,
+    "auc": 0.8580551221966743,
+    "fn": 1858,
+    "fp": 1799,
+    "loss": 0.4991409368813038,
+    "positive_prediction_rate": 0.49639892578125,
+    "precision": 0.7788024099348334,
+    "recall": 0.773193359375,
+    "specificity": 0.7803955078125,
+    "tn": 6393,
+    "tp": 6334
+  },
+  "checkpoint": "outputs/runs/present_r5_da_k4_pilot/flattened_mlp_seed9003/best_checkpoint.pt",
+  "data_dir": "data/generated/present_r5_da_k4_pilot",
+  "device": "cpu",
+  "epochs_completed": 15,
+  "experiment_name": "present_r5_da_k4_pilot",
+  "format_version": 1,
+  "model_kwargs": {
+    "block_bits": 64,
+    "dropout": 0.0,
+    "hidden_dims": [
+      256,
+      128
+    ],
+    "k": 4
+  },
+  "model_type": "flattened_mlp",
+  "run_name": "flattened_mlp_seed9003",
+  "seed": 9003,
+  "total_training_seconds": 29.24235951599985,
+  "trainable_parameters": 98817,
+  "training_spec": {
+    "batch_size": 512,
+    "deterministic": true,
+    "early_stopping_patience": 7,
+    "epochs": 30,
+    "evaluation_batch_size": 2048,
+    "learning_rate": 0.001,
+    "min_delta": 0.0001,
+    "num_workers": 0,
+    "selection_metric": "auc",
+    "torch_num_interop_threads": 1,
+    "torch_num_threads": 4,
+    "weight_decay": 0.0
+  },
+  "validation_metrics": {
+    "accuracy": 0.7769775390625,
+    "advantage": 0.553955078125,
+    "auc": 0.8600029498338699,
+    "fn": 1843,
+    "fp": 1811,
+    "loss": 0.49409520626068115,
+    "positive_prediction_rate": 0.498046875,
+    "precision": 0.7780637254901961,
+    "recall": 0.7750244140625,
+    "specificity": 0.7789306640625,
+    "tn": 6381,
+    "tp": 6349
+  }
+}

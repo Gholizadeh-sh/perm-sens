@@ -1,0 +1,14 @@
+# Local environment and build caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+*.patch
+.env
+.env.*
+Chen_PRESENT_Audit/upstream_cache/
+# Saved datasets, checkpoints, predictions, logs and aggregates are intentional
+# research artifacts. Do not ignore data/generated or outputs globally.

@@ -1,0 +1,14 @@
+{
+  "experiment_name": "present_k4_permutation_pilot",
+  "cipher": "present64_80",
+  "rounds": null,
+  "difference_set_name": null,
+  "k": 4,
+  "train_examples": null,
+  "validation_examples": null,
+  "test_examples": null,
+  "data_seeds": [20260701],
+  "train_seeds": [9001, 9002, 9003],
+  "models": ["mlp_flat", "deep_sets_mean"],
+  "notes": "Fill round count, difference set, and sizes after the first generator/model pilot."
+}
